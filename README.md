@@ -11,7 +11,7 @@
   </a>
 
   <p align="center">
-    <strong>📍 Tundla, Uttar Pradesh, India 283204 🇮🇳 &bull; 🌐 Global Remote &bull; 🚀 Available for High-Impact Engineering Roles & Ambitious Builds</strong>
+    <strong>📍 India 🇮🇳 &bull; 🌐 Global Remote &bull; 🚀 Available for High-Impact Engineering Roles & Ambitious Builds</strong>
   </p>
 
   <!-- SOCIAL & DIRECT CONNECT MATRIX -->
@@ -62,7 +62,7 @@
 identity:
   engineer: "Aryan Sharma"
   role: "3D Creative Engineer & Full-Stack Systems Architect"
-  location: "Tundla, Uttar Pradesh, India 283204 🇮🇳"
+  location: "India 🇮🇳 (Available Worldwide - Remote)"
   direct_inbox: "aaddisharmarkczw@gmail.com"
   core_engineering:
     - "3D Spatial WebGL & Interactive Graphics (Three.js / Canvas 2D & 3D)"
