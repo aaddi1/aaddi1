@@ -9,6 +9,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: generate-snake-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     permissions:
@@ -18,7 +22,7 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Generate Contribution Grid Snake
         uses: Platane/snk/svg-only@v3
@@ -31,7 +35,7 @@ jobs:
             assets/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Push to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
@@ -47,5 +51,13 @@ jobs:
             echo "No changes in snake SVGs"
           else
             git commit -m "chore(snake): sync latest contribution grid snake [skip ci]"
-            git push origin main
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main || true
+              if git push origin main; then
+                exit 0
+              fi
+              echo "Push attempt ${attempt} failed; retrying in $((attempt * 5))s..."
+              sleep $((attempt * 5))
+            done
+            exit 1
           fi
