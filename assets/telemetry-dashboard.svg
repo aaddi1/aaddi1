@@ -57,9 +57,9 @@
     <g transform="translate(0, 0)">
       <rect width="205" height="98" rx="8" class="g-inner" stroke="url(#t-rainbow-border)" stroke-width="1.2" class="t-rainbow"/>
       <text x="14" y="24" class="t-mono" font-size="9" font-weight="600">CREDENTIALS VAULT</text>
-      <text x="14" y="56" fill="#0969da" class="t-num" font-size="28">17+</text>
+      <text x="14" y="56" fill="#0969da" class="t-num" font-size="28">33+</text>
       <text x="14" y="74" class="t-sans" font-size="10.5">Verified Certifications</text>
-      <text x="14" y="88" fill="#0969da" class="t-mono" font-size="8.5">AWS • Oracle • Google</text>
+      <text x="14" y="88" fill="#0969da" class="t-mono" font-size="8.5">ISRO • Google • IBM • AWS</text>
     </g>
 
     <!-- Stat Card 2 -->

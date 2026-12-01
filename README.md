@@ -39,16 +39,16 @@
   <!-- LIVE GITHUB REAL-TIME ACTIVITY BADGES -->
   <p align="center">
     <a href="https://github.com/aaddi1">
-      <img src="https://img.shields.io/badge/Contributions-2,195+_Live-3FB950?style=flat-square&logo=github&logoColor=white" alt="Live Total Contributions (2,195+)" />
+      <img src="https://img.shields.io/badge/Contributions-2,215+_Live-3FB950?style=flat-square&logo=github&logoColor=white" alt="Live Total Contributions (2,215+)" />
     </a>
     <a href="https://github.com/aaddi1">
-      <img src="https://img.shields.io/badge/Daily_Streak-53_Days_Active-F59E0B?style=flat-square&logo=githubactions&logoColor=white" alt="Daily Streak (53 Days)" />
+      <img src="https://img.shields.io/badge/Longest_Streak-220_Days-F59E0B?style=flat-square&logo=githubactions&logoColor=white" alt="Longest Streak (220 Days)" />
     </a>
     <a href="https://github.com/aaddi1?tab=repositories">
       <img src="https://img.shields.io/badge/Public_Repos-7_Architectures-58A6FF?style=flat-square&logo=git&logoColor=white" alt="Public Repositories" />
     </a>
-    <a href="https://github.com/aaddi1/My-Portfolio">
-      <img src="https://img.shields.io/badge/Credentials-17+_Certified-8250DF?style=flat-square&logo=oracle&logoColor=white" alt="Verified Credentials" />
+    <a href="https://aaddi1.github.io/My-Portfolio/#certificates">
+      <img src="https://img.shields.io/badge/Credentials-33+_Certified-8250DF?style=flat-square&logo=googlecloud&logoColor=white" alt="33+ Verified Credentials" />
     </a>
   </p>
 
@@ -70,7 +70,7 @@ identity:
     - "Relational Database Architecture (PostgreSQL / Complex SQL / Normalized Schemas)"
     - "High-Speed Computational Modules (Compiled C++ / Python Data Pipelines)"
     - "Apple-Inspired Liquid Glass UI & Fluid Design Systems"
-  credentials_vault: "17+ Official Certifications & 4 Enterprise Job Simulations"
+  credentials_vault: "33+ Official Certifications & 4 Enterprise Job Simulations"
   status: "Open for high-velocity software engineering, full-stack systems & 3D builds"
 ```
 
@@ -82,7 +82,7 @@ Rather than relying on templates or pre-packaged abstractions, I build the core 
 * **🖥️ Custom Server Engines:** Developing scalable Node.js and Express REST services, microservices, and asynchronous event streams.
 * **🗄️ Relational Database & SQL Design:** Designing normalized PostgreSQL databases, foreign key constraints, indexes, and complex analytical SQL queries.
 * **⚡ High-Throughput C++ & Python:** Writing compiled C++ modules and Python data pipelines for low-latency math, analytics acceleration, and business intelligence.
-* **🏆 Verified Industry Standards:** Backed by 17+ official credentials and 4 enterprise job simulations across AWS, Google Play, Oracle, IBM, Deloitte, and ISRO.
+* **🏆 Verified Industry Standards:** Backed by 33+ official credentials and 4 enterprise job simulations across ISRO, Google Professional & DeepMind, Google Cloud, Play Store, IBM, Cisco, Anthropic, AWS, Oracle, and Deloitte.
 
 ---
 
@@ -135,7 +135,7 @@ Rather than relying on templates or pre-packaged abstractions, I build the core 
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaddi1/aaddi1/main/assets/github-streak-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaddi1/aaddi1/main/assets/github-streak-light.svg" />
-        <img src="https://raw.githubusercontent.com/aaddi1/aaddi1/main/assets/github-streak-dark.svg" alt="Aryan Sharma's GitHub Streak — 53 Days Active & 2,195 Total Contributions" />
+        <img src="https://raw.githubusercontent.com/aaddi1/aaddi1/main/assets/github-streak-dark.svg" alt="Aryan Sharma's GitHub Streak — 220 Days Longest Streak & 2,215+ Total Contributions" />
       </picture>
     </a>
   </p>
@@ -151,11 +151,11 @@ Rather than relying on templates or pre-packaged abstractions, I build the core 
     </a>
   </p>
 
-  <!-- 2,195+ LIVE CONTRIBUTIONS & ACTIVITY GRAPH -->
-  <h4>⚡ 2,195+ Total Contributions (Live Synchronized Heatmap)</h4>
+  <!-- 2,215+ LIVE CONTRIBUTIONS & ACTIVITY GRAPH -->
+  <h4>⚡ 2,215+ Total Contributions (Live Synchronized Heatmap)</h4>
   <p align="center">
     <a href="https://github.com/aaddi1">
-      <img src="https://ghchart.rshah.org/3FB950/aaddi1" alt="Aryan Sharma's Live GitHub Contribution Graph — 2,195+ Contributions" width="100%" />
+      <img src="https://ghchart.rshah.org/3FB950/aaddi1" alt="Aryan Sharma's Live GitHub Contribution Graph — 2,215+ Contributions" width="100%" />
     </a>
   </p>
 
@@ -171,15 +171,22 @@ Rather than relying on templates or pre-packaged abstractions, I build the core 
 
   <br />
 
-  <!-- OFFICIAL LIVE GITHUB TROPHIES (FULL COMPLETE SET) -->
+  <!-- OFFICIAL LIVE GITHUB TROPHIES (EARNED TROPHIES) -->
   <h4>🏆 Official Live GitHub Profile Trophies</h4>
   <p align="center">
     <a href="https://github.com/ryo-ma/github-profile-trophy">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-zeta.vercel.app/?username=aaddi1&theme=gitdimmed&no-frame=true&no-bg=true&margin_w=6" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-zeta.vercel.app/?username=aaddi1&theme=flat&no-frame=true&no-bg=true&margin_w=6" />
-        <img src="https://github-profile-trophy-zeta.vercel.app/?username=aaddi1&theme=gitdimmed&no-frame=true&no-bg=true&margin_w=6" alt="Aryan Sharma's GitHub Trophies" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-zeta.vercel.app/?username=aaddi1&theme=gitdimmed&no-frame=true&no-bg=true&margin_w=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-zeta.vercel.app/?username=aaddi1&theme=flat&no-frame=true&no-bg=true&margin_w=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
+        <img src="https://github-profile-trophy-zeta.vercel.app/?username=aaddi1&theme=gitdimmed&no-frame=true&no-bg=true&margin_w=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="Aryan Sharma's GitHub Trophies" />
       </picture>
+    </a>
+  </p>
+
+  <!-- TELEMETRY & CREDENTIALS GLASS VAULT -->
+  <p align="center">
+    <a href="https://aaddi1.github.io/My-Portfolio/#certificates">
+      <img src="https://raw.githubusercontent.com/aaddi1/aaddi1/main/assets/telemetry-dashboard.svg" alt="Aryan Sharma Developer Telemetry Dashboard" width="100%" />
     </a>
   </p>
 
@@ -487,31 +494,33 @@ Here is an architectural breakdown of major production platforms designed and de
 
 ---
 
-### 🎖️ Verified Credentials
+### 🎖️ Verified Credentials (33 Synced &amp; Ranked)
 
 <div align="center">
-  <p>Official certifications, accredited credentials, and enterprise simulations awarded to <strong>Aryan Sharma</strong>.</p>
+  <p>Official certifications, accredited credentials, and enterprise simulations awarded to <strong>Aryan Sharma</strong> &mdash; synced with <a href="https://aaddi1.github.io/My-Portfolio/#certificates">Live 3D Portfolio</a> &amp; <a href="https://www.linkedin.com/in/aryan-sharma11/details/certifications/">LinkedIn</a>.</p>
 </div>
 
 | Issuing Body | Official Organization Logo | Verified Specialization | Credential Link |
 | :--- | :---: | :--- | :---: |
-| **Google Play Academy** | ![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white) | **Store Listing Optimization & Policy Systems** (ID: 194626223) | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/google_play_store_listing.pdf) |
-| **Amazon Web Services** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) | **AWS Developer Learning Plan** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/aws_training.pdf) |
-| **Scaler & AWS** | ![Scaler](https://img.shields.io/badge/AWS_Scaler-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) | **AWS Cloud Architecture & Scaler Certification** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/scaler_certificate.png) |
-| **Oracle University** | ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) | **Java Learning Explorer Badge** (OOP & JVM Logic) | [Inspect Badge ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/oracle_java_badge.png) |
-| **IBM SkillsBuild** | ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | **Artificial Intelligence Fundamentals** (ID: ea9a30e3) | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/ibm_ai_fundamentals.pdf) |
-| **ISRO / IIRS** | ![ISRO](https://img.shields.io/badge/ISRO-FF6F00?style=flat-square&logo=nasa&logoColor=white) | **IIRS / ISRO Outreach Program** (Space Remote Sensing) | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/isro_edusat_outreach.pdf) |
+| **ISRO / IIRS** | ![ISRO](https://img.shields.io/badge/ISRO-FF6F00?style=flat-square&logo=nasa&logoColor=white) | **AI/ML for HydroInformatics** (ID: 2026235104339) | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/isro_aiml_hydroinformatics.pdf) |
+| **Google Professional** | ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | **Google AI Essentials Specialization (5 Courses)** (ID: 2LXO725O2N19) | [Verify ↗](https://coursera.org/verify/specialization/2LXO725O2N19) |
+| **Google Cloud** | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) | **Deploy Multi-Agent Architectures (Advanced)** (ADK, A2A, MCP) | [Verify ↗](https://www.credly.com/badges/d3b0c0f2-1276-4008-903f-5fed0dfa959f/linked_in_profile) |
+| **Google DeepMind** | ![Google DeepMind](https://img.shields.io/badge/Google_DeepMind-4285F4?style=flat-square&logo=google&logoColor=white) | **Train A Small Language Model** (ID: 29099655) | [Verify ↗](https://www.skills.google/public_profiles/4a389246-e197-41df-ba1d-80d69df21853/badges/29099655) |
+| **Google Play Academy** | ![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white) | **Store Listing Certificate** (ID: 194626223 · Valid 2026–2029) | [Verify ↗](https://www.credential.net/6ca0c1f9-41b3-4260-ad99-955ab5d633df) |
+| **IBM SkillsBuild** | ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | **Artificial Intelligence Fundamentals** (ID: ea9a30e3) | [Verify ↗](https://www.credly.com/badges/ea9a30e3-b536-46b0-99a5-d80591476647) |
+| **ISRO / IIRS** | ![ISRO](https://img.shields.io/badge/ISRO-FF6F00?style=flat-square&logo=nasa&logoColor=white) | **Vigyaan Charcha (विज्ञान चर्चा)** (10-Hr Space Science Program) | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/isro_vigyaan_charcha.pdf) |
+| **Google / Coursera** | ![Google](https://img.shields.io/badge/Google_Prompting-34A853?style=flat-square&logo=google&logoColor=white) | **Google Prompting Essentials** (Credly Verified Badge) | [Verify ↗](https://www.credly.com/badges/551def7e-0cbe-4bca-be8e-f7f1990cf312/linked_in_profile) |
+| **Anthropic Academy** | ![Anthropic](https://img.shields.io/badge/Anthropic-D97706?style=flat-square&logo=anthropic&logoColor=white) | **Claude Code in Action · Claude Code 101 · Claude 101** | [Inspect Badges ↗](https://aaddi1.github.io/My-Portfolio/#certificates) |
+| **Google Cloud** | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) | **Vertex AI Gemini API · AI Studio · Speech/NLP APIs · Gemini Enterprise** | [Inspect Badges ↗](https://aaddi1.github.io/My-Portfolio/#certificates) |
+| **Amazon Web Services** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) | **AWS Developer Learning Plan & Scaler Cloud Excellence** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/aws_training.pdf) |
+| **Cisco NetAcad** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | **Introduction to Cybersecurity** (87/100 Advanced · ID: a6c30b0a) | [Verify ↗](https://www.credly.com/badges/40ae4d64-3765-4171-a6af-378f53e24245/linked_in_profile) |
+| **Boston Consulting Group** | ![BCG](https://img.shields.io/badge/BCG_X-005B5B?style=flat-square&logo=bostonconsultinggroup&logoColor=white) | **BCG X GenAI Job Simulation** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/bcgx_certificate.pdf) |
 | **Deloitte** | ![Deloitte](https://img.shields.io/badge/Deloitte-86BC25?style=flat-square&logo=deloitte&logoColor=white) | **Cyber Security Job Simulation** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/deloitte_cyber_simulation.pdf) |
 | **Bank of America** | ![BofA](https://img.shields.io/badge/Bank_of_America-012169?style=flat-square&logo=bankofamerica&logoColor=white) | **Global Markets Sales & Trading Analyst** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/bank_of_america_certificate.pdf) |
-| **Boston Consulting Group** | ![BCG](https://img.shields.io/badge/BCG_X-005B5B?style=flat-square&logo=bostonconsultinggroup&logoColor=white) | **BCG X Data & Strategy Job Simulation** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/bcgx_certificate.pdf) |
-| **Mastercard Advisors** | ![Mastercard](https://img.shields.io/badge/Mastercard-EB001B?style=flat-square&logo=mastercard&logoColor=white) | **Management Consulting Simulation** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/mastercard_advisors_consulting.pdf) |
-| **Anthropic Academy** | ![Anthropic](https://img.shields.io/badge/Anthropic-D97706?style=flat-square&logo=anthropic&logoColor=white) | **Claude Code in Action Certification** | [Inspect Badge ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/claude_code_in_action.png) |
-| **Anthropic Academy** | ![Anthropic](https://img.shields.io/badge/Anthropic-D97706?style=flat-square&logo=anthropic&logoColor=white) | **Claude Code 101 Certification** | [Inspect Badge ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/claude_code_101.png) |
-| **Anthropic Academy** | ![Anthropic](https://img.shields.io/badge/Anthropic-D97706?style=flat-square&logo=anthropic&logoColor=white) | **Claude 101 Certification** | [Inspect Badge ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/claude_101.png) |
-| **HP LIFE** | ![HP](https://img.shields.io/badge/HP_LIFE-0096D6?style=flat-square&logo=hp&logoColor=white) | **Critical Thinking in Modern Technology Systems** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/critical_thinking_ai.pdf) |
-| **Data Specialization** | ![SQL](https://img.shields.io/badge/SQL_Database-4479A1?style=flat-square&logo=mysql&logoColor=white) | **SQL for Data Science & Analytics** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/sql_for_data_science.pdf) |
-| **Full-Stack Program** | ![FullStack](https://img.shields.io/badge/Full_Stack-339933?style=flat-square&logo=node.js&logoColor=white) | **Full-Stack Web Development 101** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/fullstack_development_101.pdf) |
-| **Microsoft Ecosystem** | ![Microsoft](https://img.shields.io/badge/Microsoft-5E5E5E?style=flat-square&logo=microsoft&logoColor=white) | **Introduction to Blazor & WebAssembly** | [Inspect SVG ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/intro_to_blazor.svg) |
+| **Mastercard Advisors** | ![Mastercard](https://img.shields.io/badge/Mastercard-EB001B?style=flat-square&logo=mastercard&logoColor=white) | **Advisors & Consulting Services Simulation** | [Inspect Credential ↗](https://github.com/aaddi1/My-Portfolio/blob/main/certificates/mastercard_advisors_consulting.pdf) |
+| **Oracle & Microsoft** | ![Oracle](https://img.shields.io/badge/Oracle_&_Microsoft-F80000?style=flat-square&logo=oracle&logoColor=white) | **Oracle Java Explorer · Microsoft Learn Intro to Blazor** | [Inspect Badges ↗](https://aaddi1.github.io/My-Portfolio/#certificates) |
+| **HP LIFE & Simplilearn** | ![Simplilearn](https://img.shields.io/badge/HP_&_Simplilearn-0096D6?style=flat-square&logo=hp&logoColor=white) | **Critical Thinking AI · Full-Stack 101 · SQL for Data Science** | [Inspect All 33 ↗](https://aaddi1.github.io/My-Portfolio/#certificates) |
+| **Google Coursera & Govt** | ![MyGov](https://img.shields.io/badge/Coursera_&_MyGov-FF9933?style=flat-square&logo=coursera&logoColor=white) | **4 Google AI Courses · MeitY/DSCI Cyber Quiz · EPFO Quiz 2026** | [Inspect All 33 ↗](https://aaddi1.github.io/My-Portfolio/#certificates) |
 
 ---
 
